@@ -1,0 +1,11 @@
+{
+  "presets": [
+    {
+      "name": "Default i-4",
+      "threshold_cm": 5.0,
+      "landing_offsets": [
+        -4
+      ]
+    }
+  ]
+}

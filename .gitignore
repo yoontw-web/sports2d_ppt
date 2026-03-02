@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local tooling/cache
+.claude/
+
+# Generated or large runtime data
+input/
+output_ppt/
+data/*.xlsx
+data/*.xls
+data/*.xlsm
+_backup/
+
+# Video utility generated/input files
+영상반전도구/videos_to_flip/
+영상반전도구/flipped_videos/
+영상반전도구/__pycache__/
+
+# PPT/PDF converter generated artifacts
+ppt_pdf_converter/ppts_to_convert/*.pptx
+ppt_pdf_converter/converted_pdf/*.pdf
+
+# Keep placeholder files where present
+!ppt_pdf_converter/ppts_to_convert/.gitkeep
+!ppt_pdf_converter/converted_pdf/.gitkeep
